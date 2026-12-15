@@ -1,6 +1,6 @@
 # Merle Klein portfolio
 
-Angular application featuring Health Coach and AgentFlow, a consulting section, and a public HTML/PDF resume. Legacy language, algorithm, game, and theme routes redirect to the portfolio homepage; their source remains retained but is no longer loaded by the portfolio.
+Angular application featuring Health Coach and AgentFlow, an employment opportunities section, and a public HTML/PDF resume. Legacy language, algorithm, game, and theme routes redirect to the portfolio homepage; their source remains retained but is no longer loaded by the portfolio.
 
 ## Local development
 

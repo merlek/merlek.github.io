@@ -6,12 +6,12 @@
   "sections": [
     {
       "id": "software-engineer",
-      "heading": "Software Engineer",
+      "heading": "Full-Stack Software Engineer",
       "blocks": [
         {
           "title": "",
           "paragraphs": [
-            "Software engineer with 10+ years of professional experience building commerce, subscription, licensing, and authentication systems. Combines Java and Spring backend development with Wolfram Language ERP services and full-stack delivery. Experience owning pricing logic, improving API performance, and integrating payment and identity platforms."
+            "Full-stack software engineer with 10+ years of professional experience building commerce, subscription, licensing, and authentication systems. Builds Angular and TypeScript interfaces backed by Java/Spring APIs and Wolfram Language ERP services. Experience owning pricing logic, improving API performance, and integrating payment and identity platforms."
           ],
           "links": [],
           "bullets": []
@@ -47,10 +47,10 @@
           ],
           "links": [],
           "bullets": [
-            "Assumed primary development ownership of the ERP pricing engine, implementing product and market-specific pricing, subscription-renewal rules, and price-change reporting across currencies.",
-            "Improved site-user management API performance by resolving subscription-site lookup failures, reducing dependencies, and optimizing repeated per-user work.",
             "Built ERP-backed site-administration APIs and interfaces in Wolfram Account, including concurrent user uploads, progress feedback, and more reliable access management for large institutional sites.",
+            "Assumed primary development ownership of the ERP pricing engine, implementing product and market-specific pricing, subscription-renewal rules, and price-change reporting across currencies.",
             "Integrated Apple Pay, Google Pay, and Alipay through Stripe across online checkout and ERP payment workflows, and added wallet-based billing updates in Wolfram Account.",
+            "Improved site-user management API performance by resolving subscription-site lookup failures, reducing dependencies, and optimizing repeated per-user work.",
             "Modernized the backend API for online purchasing and subscriptions to Java 21, Spring Boot 3, and Tomcat 10, including OAuth2/OIDC browser authentication and expanded regression and integration coverage; in testing.",
             "Implemented Android in-app subscriptions across Java services and ERP, supporting Wolfram|Alpha Pro purchases through Google Play and access to subscriptions bought directly from Wolfram.",
             "Built automated execution-time regression checks into the ERP unit-test framework to help detect performance regressions.",
@@ -64,23 +64,25 @@
       "heading": "Personal Projects",
       "blocks": [
         {
-          "title": "Health Coach | iPhone Workout Journal | Private external TestFlight beta",
+          "title": "Health Coach | iPhone and Apple Watch Workout Journal | TestFlight beta",
           "paragraphs": [],
           "links": [
             "https://merlek.github.io/#/projects/health-coach"
           ],
           "bullets": [
-            "Built an iPhone workout journal with Angular, Ionic, TypeScript, and Capacitor/Swift bridges for Apple Health access and protected on-device storage.",
-            "Implemented set logging, history, user-approved progression changes, atomic local saves with recovery, CSV import validation and duplicate prevention, and JSON backup/restore; verified builds and domain/import behavior through automated tests and simulator workflows."
+            "Built an iPhone and Apple Watch workout journal using Angular, Ionic, TypeScript, and Capacitor/Swift bridges, with WatchConnectivity and protected SQLite storage.",
+            "Implemented phone-owned workout persistence and offline Watch reconciliation with durable commands and receipt-based replay; verified upgrade and recovery paths that preserve history and drafts, and distributed private TestFlight builds."
           ]
         },
         {
-          "title": "AgentFlow | Project Planning and AI Coordination | In development",
+          "title": "AgentFlow | Local AI Development Workflows | Private pre-release",
           "paragraphs": [],
-          "links": [],
+          "links": [
+            "https://merlek.github.io/#/projects/agentflow"
+          ],
           "bullets": [
-            "Developed an Angular/TypeScript project workspace with a Node.js server and SQLite persistence for project registration, discovery, planning, and attention tracking.",
-            "Implemented portable project-knowledge exports in JSON and Markdown and bounded public-HTTPS repository acquisition, keeping external project source separate from application-owned state."
+            "Built an Angular/TypeScript and Node.js/SQLite workspace integrating issue tracking, pull-request context, and local Codex delegation with isolated Git worktrees.",
+            "Implemented permission-scoped execution, durable workflow recovery, schema-validated agent reports, and portable JSON/Markdown context; validated packaged pre-release candidates with automated integration tests and local smoke checks."
           ]
         }
       ]
