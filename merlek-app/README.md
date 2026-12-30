@@ -8,6 +8,8 @@ Use Node 24.15 or later within Node 24, and npm 11 or later. `.nvmrc` selects No
 
 The app uses Angular/CLI 22.2.3, Bootstrap 5.3.8, ng-bootstrap 21, ngx-bootstrap 22, RxJS 7.8.2, Font Awesome 7.3.1, Sass 1.105.2, and Vitest 5. Versions are pinned in the lockfile. TypeScript 6.0.3 is the newest compatible version: Angular 22 requires TypeScript >=6.0 and <6.1, so TypeScript 7 is intentionally excluded. See the [Angular compatibility table](https://angular.dev/reference/versions).
 
+Vite is pinned through an npm override to 8.3.7 to address the critical development-server advisory and the Windows launch-editor advisory until Angular supplies a patched version in the 22.2 line. The lockfile also updates domutils and parse5 within their existing consumer ranges for high-severity advisories.
+
 Unused jQuery, core-js, rxjs-compat, Popper v1, matrix/vector direct dependencies, and retired Karma/Protractor/TSLint tooling have been removed. The two used personal helper libraries are pinned to their latest upstream commits. They still ship CommonJS bundles; the build records these known dependencies explicitly.
 
 Existing module-based components retain eager change detection so async vocabulary loads and animation controls keep their established behavior. The game canvas adapter lets the game manager own its render loop rather than accepting automatic state-free draws from the newer canvas library.
