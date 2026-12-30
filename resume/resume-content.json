@@ -11,7 +11,7 @@
         {
           "title": "",
           "paragraphs": [
-            "Full-stack software engineer with 10+ years of professional experience building commerce, subscription, licensing, and authentication systems. Builds Angular and TypeScript interfaces backed by Java/Spring APIs and Wolfram Language ERP services. Experience owning pricing logic, improving API performance, and integrating payment and identity platforms."
+            "Full-stack software engineer with 10+ years of professional experience building commerce, subscription, and licensing systems. Develops Angular/TypeScript interfaces, Java/Spring APIs, and Wolfram Language ERP services. Primary developer for pricing and renewal rules, with Stripe integrations, checkout concurrency fixes, and automated regression protection. Uses Codex throughout development."
           ],
           "links": [],
           "bullets": []
@@ -25,11 +25,11 @@
         {
           "title": "",
           "paragraphs": [
-            "Languages: Java, Wolfram Language, JavaScript, TypeScript, SQL",
-            "Backend: Spring Boot, Spring, REST APIs, MySQL, Tomcat, Gradle",
+            "Languages: Java, TypeScript, JavaScript, SQL, Wolfram Language",
+            "Backend: Spring Boot, REST APIs, MySQL; Node.js and SQLite (personal projects)",
             "Frontend: Angular, HTML, CSS/SCSS",
-            "Integrations: Stripe, Google Play subscriptions, JWT",
-            "Engineering: API profiling, batch processing, unit and performance-regression testing, Git, Jira, Codex"
+            "Integrations: Stripe, Apple Pay, Google Pay, Alipay, Google Play subscriptions",
+            "Engineering: API profiling, batch processing, regression testing, Gradle, Git, Jira, Codex"
           ],
           "links": [],
           "bullets": []
@@ -47,14 +47,15 @@
           ],
           "links": [],
           "bullets": [
-            "Built ERP-backed site-administration APIs and interfaces in Wolfram Account, including concurrent user uploads, progress feedback, and more reliable access management for large institutional sites.",
-            "Assumed primary development ownership of the ERP pricing engine, implementing product and market-specific pricing, subscription-renewal rules, and price-change reporting across currencies.",
-            "Integrated Apple Pay, Google Pay, and Alipay through Stripe across online checkout and ERP payment workflows, and added wallet-based billing updates in Wolfram Account.",
-            "Improved site-user management API performance by resolving subscription-site lookup failures, reducing dependencies, and optimizing repeated per-user work.",
-            "Modernized the backend API for online purchasing and subscriptions to Java 21, Spring Boot 3, and Tomcat 10, including OAuth2/OIDC browser authentication and expanded regression and integration coverage; in testing.",
-            "Implemented Android in-app subscriptions across Java services and ERP, supporting Wolfram|Alpha Pro purchases through Google Play and access to subscriptions bought directly from Wolfram.",
+            "Built account interfaces and ERP-backed APIs for site-user and license-access management, with concurrent batch uploads and progress feedback.",
+            "Assumed primary development ownership of the ERP pricing engine, implementing product and market-specific prices, subscription-renewal rules, currency handling, and price-change reports.",
+            "Integrated Stripe-based digital wallets and account billing updates; implemented Strong Customer Authentication (SCA) and subscription webhooks.",
+            "Resolved cross-account Stripe payment-update failures and eliminated a checkout race condition that produced inconsistent prices during concurrent cart updates.",
+            "Implemented Google Play subscription purchase and update workflows across Java services and ERP, supporting in-app and direct-purchase access to Wolfram|Alpha Pro.",
+            "Improved site-user API performance by fixing subscription-site lookups, removing dependencies, and eliminating repeated per-user work.",
+            "Modernized the purchasing and subscriptions API to Java 21, Spring Boot 3, and Tomcat 10, with expanded regression and integration coverage; in testing.",
             "Built automated execution-time regression checks into the ERP unit-test framework to help detect performance regressions.",
-            "Implemented a site-license discovery API for AI clients using domain and IP-based availability checks, product access links, and fallback recommendations."
+            "Implemented a site-license discovery API for AI clients, returning domain/IP-based availability, product access links, and fallback recommendations."
           ]
         }
       ]
